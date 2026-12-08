@@ -3,7 +3,7 @@ using UnityEngine;
 public class HitboxScript : MonoBehaviour
 {
     [SerializeField] private bool isHitboxOfPlayer;
-    [SerializeField]private ScoreScript scorescript;
+    [SerializeField] private ScoreScript scorescript;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {

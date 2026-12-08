@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e5fd441ee8c59fa7c88146c16b1d1c4a
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 332078
+  packageName: BoldPixels
+  packageVersion: 1.5.0
+  assetPath: Assets/Scenes/TextScene.unity
+  uploadId: 785910
