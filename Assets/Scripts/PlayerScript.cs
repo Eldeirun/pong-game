@@ -6,10 +6,13 @@ public class PlayerScript : MonoBehaviour
     
     [SerializeField] private InputAction playerControls;
     [SerializeField] private float moveDirection; 
-    
+    [SerializeField] private float moveSpeed = 5.0f;
+    private static float screenHeight = 3.7f;
+    private GameObject ball;
     void Start()
     {
         playerControls.Enable();
+        ball = GameObject.FindWithTag("Ball");
     }
 
     // Update is called once per frame
@@ -21,6 +24,11 @@ public class PlayerScript : MonoBehaviour
 
     void FixedUpdate()
     {
-        transform.Translate(Vector2.up * moveDirection * Time.deltaTime);
+        Vector2 pos = transform.position;
+        //transform.Translate(Vector2.up * moveDirection * moveSpeed * Time.deltaTime);
+        //transform.position = Vector2.MoveTowards(transform.position, screenHeightVector * moveDirection, moveDirection * moveSpeed * Time.deltaTime);
+        pos.y += moveDirection * moveSpeed * Time.fixedDeltaTime;
+        pos.y = Mathf.Clamp(pos.y, -screenHeight, screenHeight);
+        transform.position = pos;
     }
 }
