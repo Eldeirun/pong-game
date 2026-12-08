@@ -31,4 +31,12 @@ public class PlayerScript : MonoBehaviour
         pos.y = Mathf.Clamp(pos.y, -screenHeight, screenHeight);
         transform.position = pos;
     }
+
+     /* void OnCollisionEnter(Collision collision)
+    {
+        GameObject other = collision.gameObject;
+        Rigidbody2D otherrb = other.GetComponent<Rigidbody2D>(); 
+    }
+    */
+
 }
