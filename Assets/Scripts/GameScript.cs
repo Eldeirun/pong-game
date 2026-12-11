@@ -1,10 +1,10 @@
 using UnityEngine;
+using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 
 public class GameScript : MonoBehaviour
 {
-    [SerializeField] private ScoreScript scorescript;
-    [SerializeField] private int matchPoint;
+    [SerializeField] private Button[] UIButtons = new Button[2];
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -17,8 +17,11 @@ public class GameScript : MonoBehaviour
         
     }
 
-    void StartGame()
+    public void StartGame()
     {
         SceneManager.LoadScene("SampleScene");
     }
+
+    
+
 }
