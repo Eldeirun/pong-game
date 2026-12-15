@@ -4,12 +4,12 @@ using UnityEngine;
 
 public class BallScript : MonoBehaviour
 {
-    Rigidbody2D rb;
+    public Rigidbody2D rb;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    private float ballSpeed = 5.0f;
-    private float ballAngleDegree;
-    private float ballAngleRadians;
-    private Vector2 movement;
+    public float ballSpeed = 5.0f;
+    public float ballAngleDegree;
+    public float ballAngleRadians;
+    public Vector2 movement;
     void Start()
     {
         rb =  GetComponent<Rigidbody2D>();
